@@ -22,7 +22,7 @@ class CustomColumn {
 	function manageColumns( $columns ) {
 		unset( $columns['date'] );
 		// Only show the shortcode column if the shortcode is actually registered.
-		if ( shortcode_exists( 'video_player' ) ) {
+		if ( shortcode_exists( 'vpbp_video_player' ) ) {
 			$columns['shortcode'] = __( 'Shortcode', 'video-player-block' );
 		}
 		$columns['date'] = __( 'Date', 'video-player-block' );
@@ -30,12 +30,12 @@ class CustomColumn {
 	}
 
 	function manageCustomColumns( $column_name, $post_id ) {
-		if ( 'shortcode' === $column_name && shortcode_exists( 'video_player' ) ) {
-			$shortcode = sprintf( '[video_player id=%d]', $post_id );
+		if ( 'shortcode' === $column_name && shortcode_exists( 'vpbp_video_player' ) ) {
+			$shortcode = sprintf( '[vpbp_video_player id=%d]', $post_id );
 			printf(
-				'<div class="bPlAdminShortcode" id="bPlAdminShortcode-%s">
-					<input value="%s" onclick="copyBPlAdminShortcode(\'%s\')" readonly>
-					<span class="tooltip">%s</span>
+				'<div class="vpbp-admin-shortcode" id="vpbp-admin-shortcode-%s">
+					<input value="%s" onclick="vpbpCopyShortcode(\'%s\')" readonly>
+					<span class="vpbp-tooltip">%s</span>
 				</div>',
 				esc_attr( $post_id ),
 				esc_attr( $shortcode ),

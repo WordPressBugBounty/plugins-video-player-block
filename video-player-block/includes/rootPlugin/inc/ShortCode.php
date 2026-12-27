@@ -7,7 +7,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class ShortCode {
 	function __construct() {
-		add_shortcode( 'video_player', [ $this, 'vpbp_shortcode' ] );
+		add_shortcode( 'vpbp_video_player', [ $this, 'vpbp_shortcode' ] );
+		// Old tag, kept so existing pages keep working.
+		if ( ! shortcode_exists( 'video_player' ) ) {
+			add_shortcode( 'video_player', [ $this, 'vpbp_shortcode' ] );
+		}
 	}
 
 	function vpbp_shortcode( $atts ) {
@@ -47,21 +51,23 @@ class ShortCode {
 	}
 
 	function displayContent( $post ) {
-		// Filter out freeform (null-blockName) entries produced by parse_blocks() on non-block content.
-		$blocks = array_values(
-			array_filter(
-				parse_blocks( $post->post_content ),
-				function( $block ) {
-					return ! empty( $block['blockName'] );
-				}
-			)
-		);
-
-		if ( empty( $blocks ) ) {
-			return '';
-		}
+		$block = $this->findPlayer( parse_blocks( $post->post_content ) );
 
 		// render_block() output is trusted WordPress core output — no need for wp_kses_post().
-		return render_block( $blocks[0] );
+		return $block ? render_block( $block ) : '';
+	}
+
+	// The first player, also when it sits inside a Group or Columns.
+	private function findPlayer( $blocks ) {
+		foreach ( $blocks as $block ) {
+			if ( 'vpb/video' === $block['blockName'] ) {
+				return $block;
+			}
+			$found = $this->findPlayer( $block['innerBlocks'] );
+			if ( $found ) {
+				return $found;
+			}
+		}
+		return null;
 	}
 }

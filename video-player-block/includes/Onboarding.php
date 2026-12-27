@@ -2,11 +2,8 @@
 /**
  * First-run onboarding tours (Driver.js coach marks).
  *
- * Five contexts, each shown once per user:
- * - "adminmenu":  the main WP Dashboard (sidebar menu orientation)
- * - "editor":     the block editor on a normal post/page (insert → customize
- *                 → publish walkthrough)
- * - "cpt-editor": the Video Player CPT editor (fill the locked block → publish
+ * Three contexts, each shown once per user:
+ * - "cpt-editor": the Video Player CPT editor (set up the video block, then publish
  *                 a reusable player)
  * - "cpt-list":   the All Video Players list (Add New + copy the shortcode)
  * - "dashboard":  the plugin's Help & Demos admin page (section walkthrough)
@@ -23,8 +20,6 @@ class VPBP_Onboarding {
 	const CPT = 'video-player-block';
 
 	const USER_META = [
-		'adminmenu'  => 'vpbp_onboarding_adminmenu_dismissed',
-		'editor'     => 'vpbp_onboarding_dismissed',
 		'cpt-editor' => 'vpbp_onboarding_cpteditor_dismissed',
 		'cpt-list'   => 'vpbp_onboarding_cptlist_dismissed',
 		'dashboard'  => 'vpbp_onboarding_dashboard_dismissed',
@@ -38,7 +33,7 @@ class VPBP_Onboarding {
 
 	// Tours about the plugin's admin pages and menu are for the site owner: other
 	// roles cannot open Help & Demos.
-	private const ADMIN_ONLY = [ 'adminmenu', 'dashboard' ];
+	private const ADMIN_ONLY = [ 'dashboard' ];
 
 	private function should_show( $type ) {
 		if ( ! current_user_can( in_array( $type, self::ADMIN_ONLY, true ) ? 'manage_options' : 'edit_posts' ) ) return false;
@@ -68,16 +63,16 @@ class VPBP_Onboarding {
 	}
 
 	/**
-	 * Block editor. The Video Player CPT opens the same editor but is locked to
-	 * a single video block, so it gets its own (cpt-editor) walkthrough; every
-	 * other post type gets the generic editor tour.
+	 * Block editor. Only the Video Player post type gets a tour (cpt-editor).
+	 * Other post types and the main Dashboard are left alone.
 	 */
 	public function enqueue_editor() {
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 		// The post editor only: the Site Editor and widgets screen have no Publish
 		// button or post canvas, and showing the tour there would use it up.
 		if ( ! $screen || 'post' !== $screen->base ) return;
-		$context = self::CPT === $screen->post_type ? 'cpt-editor' : 'editor';
+		if ( self::CPT !== $screen->post_type ) return;
+		$context = 'cpt-editor';
 
 		if ( ! $this->should_show( $context ) ) return;
 		if ( ! $this->enqueue_assets() ) return;
@@ -85,16 +80,13 @@ class VPBP_Onboarding {
 	}
 
 	/**
-	 * Non-editor admin screens: the main Dashboard (menu orientation), the
-	 * All Video Players list (shortcode tour), and the plugin's Help & Demos
-	 * page (dashboard tour).
+	 * Non-editor admin screens: the All Video Players list (shortcode tour) and
+	 * the plugin's Help & Demos page (dashboard tour).
 	 */
 	public function enqueue_admin( $hook ) {
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( 'index.php' === $hook ) {
-			$context = 'adminmenu';
-		} elseif ( 'video-player-block_page_vpbp-help-demo' === $hook ) {
+		if ( 'video-player-block_page_vpbp-help-demo' === $hook ) {
 			$context = 'dashboard';
 		} elseif ( 'edit.php' === $hook && $screen && 'edit' === $screen->base && self::CPT === $screen->post_type ) {
 			$context = 'cpt-list';
@@ -120,7 +112,7 @@ class VPBP_Onboarding {
 			'methods'             => 'POST',
 			'callback'            => function ( $request ) {
 				$type = $request->get_param( 'context' );
-				if ( ! isset( self::USER_META[ $type ] ) ) $type = 'editor';
+				if ( ! isset( self::USER_META[ $type ] ) ) $type = 'cpt-editor';
 				update_user_meta( get_current_user_id(), self::USER_META[ $type ], 1 );
 				return rest_ensure_response( [ 'success' => true ] );
 			},
@@ -131,7 +123,7 @@ class VPBP_Onboarding {
 				'context' => [
 					'type'    => 'string',
 					'enum'    => array_keys( self::USER_META ),
-					'default' => 'editor',
+					'default' => 'cpt-editor',
 				],
 			],
 		] );

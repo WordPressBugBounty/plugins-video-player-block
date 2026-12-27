@@ -1,29 +1,27 @@
 === Video Player Block – play videos beautifully on any device ===
-Contributors: bplugins, abuhayat, himur98, freemius
+Contributors: bplugins, abuhayat, himur98
 Tags: video player, video embed, html5 video, youtube video, video block
-Tested up to: 7.1
-Stable tag: 2.3.1
+Tested up to: 7.2
+Stable tag: 2.3.2
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Video player block for Gutenberg – embed and play YouTube, Vimeo, and self-hosted HTML5 videos in a responsive, customizable player.
+Video player block for Gutenberg - embed and play YouTube, Vimeo, and self-hosted HTML5 videos in a responsive, customizable player.
 
 == Description ==
 
-**Give every video on your site a clean, responsive, fully customizable player – YouTube, Vimeo, or self-hosted MP4 – right inside the Gutenberg editor, no code required.**
+**Give every video on your site a clean, responsive, fully customizable player - YouTube, Vimeo, or self-hosted MP4 - right inside the Gutenberg editor, no code required.**
 
 [**Video Player Block**](https://bplugins.com/products/video-player-block/) | [**Pricing**](https://bplugins.com/products/video-player-block/pricing/) | [**Support**](https://bplugins.com/support/) | [**Documentation**](https://bplugins.com/docs/video-player-block/) | [**Demo**](https://bblockswp.com/demo/video-player-block-all-demos/)
 
 ### Why Video Player Block?
 
-**Video Player Block** is a lightweight WordPress video player plugin that lets you embed and play videos – YouTube, Vimeo, and self-hosted HTML5 (MP4, WebM, OGG) – in a clean, responsive, and customizable player directly inside the Gutenberg block editor.
+**Video Player Block** is a lightweight WordPress video player plugin that lets you embed and play videos - YouTube, Vimeo, and self-hosted HTML5 (MP4, WebM, OGG) - in a clean, responsive, and customizable player directly inside the Gutenberg block editor.
 
-Whether you are showcasing self-hosted MP4s or embedding YouTube and Vimeo videos, this Gutenberg video player block delivers a highly customizable video experience without writing any code – perfect for video tutorials, online courses, product demos, marketing videos, and podcast video episodes.
-
-Beyond the standard HTML5 player, the Pro version unlocks industry-leading engines like **React Video Player**, **Video.js**, and **Vidstack**, plus a full suite of Pro blocks – Video Gallery, Playlist, Lightbox, Reels, Comparison, Testimonial Card, and Transcript – along with HLS & DASH streaming and external sources like Amazon S3, DigitalOcean Spaces, and BunnyCDN.
+Whether you are showcasing self-hosted MP4s or embedding YouTube and Vimeo videos, this Gutenberg video player block delivers a highly customizable video experience without writing any code - perfect for video tutorials, online courses, product demos, marketing videos, and podcast video episodes.
 
 ### Free Features
 
@@ -43,40 +41,11 @@ Beyond the standard HTML5 player, the Pro version unlocks industry-leading engin
 - **Unlimited Video Players:** Add multiple players anywhere on your website without restrictions.
 - **Cross-Browser & iOS Friendly:** Fully compatible with Chrome, Firefox, Safari, Edge, and mobile devices (iPhone/Android).
 
-### Pro Version – Unlock Professional Video Power
+### Video Player Pro
 
-The [**Pro version**](https://bplugins.com/products/video-player-block/pricing/) adds advanced player engines, streaming support, and deep customization for professional video websites.
+[Video Player Pro](https://bplugins.com/products/video-player-block/pricing/) is a separate plugin with more player engines, streaming formats and video blocks. The free plugin does not need it and works fully on its own.
 
-**Advanced player engines:**
-
-- **React Video Player Engine:** A cutting-edge player with complete customization based on React and Media Chrome.
-- **Video.js Player Support:** Industry-standard, high-compatibility media player layouts for professional websites.
-- **Vidstack Player Engine:** A premium, state-of-the-art player layout optimized for high performance.
-
-**Pro video blocks:**
-
-- **Video Gallery:** Showcase multiple videos in grid, masonry, carousel, and bento layouts with category filters and an integrated lightbox player.
-- **Video Playlist:** Pair a video player with a clickable episode queue featuring chapters, auto-advance, watched-state persistence, and Netflix/YouTube-style sequential viewing.
-- **Video Lightbox:** Add a click-to-play trigger (thumbnail, button, or play-icon overlay) that opens any supported video in a responsive modal, deferring heavy player assets until the visitor opts in.
-- **Video Reels:** Build a vertical, swipe-driven short-form video feed (TikTok / Instagram Reels / YouTube Shorts style) for any post, page, or template.
-- **Video Comparison:** Reveal a draggable before/after slider that synchronously plays two videos side-by-side in real time.
-- **Video Testimonial Card:** Create conversion-focused social-proof cards pairing a customer photo, attributed quote, star rating, and an inline-playable video clip.
-- **Video Transcript:** Display a synchronized, clickable transcript alongside any video so viewers can jump to any moment and search engines can index the spoken content.
-
-**Streaming, sources & styling:**
-
-- **HLS (.m3u8) & DASH (.mpd) Streaming:** Deliver high-quality, modern adaptive video efficiently.
-- **Mux Video Integration:** Custom integration with Mux video servers for high-performance direct playback.
-- **External Video Sources:** Amazon S3, DigitalOcean Spaces, BunnyCDN, and other external hosting services.
-- **Custom Aspect Ratios:** Switch between 16:9, 4:3, 21:9, and custom dimensions.
-- **Glassmorphism UI Controls:** Apply blur and glassmorphic styling effects to player control backdrops.
-- **Advanced Shadow & Borders:** Custom player box shadows, border styles, and inner/outer border radius.
-- **Multiple Subtitle Support:** Add multilingual subtitle tracks (VTT) for global accessibility.
-- **Playback Speed Control:** Granular playback speed options (0.5x to 2.0x).
-- **Lazy Loading & Preloading:** Defer video loading until visible in viewport to maximize Core Web Vitals.
-- **Google Cast & Chromecast:** Wirelessly stream video from the browser player to any Chromecast-enabled TV.
-
-### How to Use – Quick Start
+### How to Use - Quick Start
 
 1. Install and activate the **Video Player Block** plugin.
 2. Open the Gutenberg editor and search for **"Video Player Block"**.
@@ -87,7 +56,7 @@ The [**Pro version**](https://bplugins.com/products/video-player-block/pricing/)
 
 For installation help, see the Installation tab.
 
-[**Live Demo**](https://bblockswp.com/demo/video-player-block-all-demos/) | [**Upgrade to Pro**](https://bplugins.com/products/video-player-block/pricing/)
+[**Live Demo**](https://bblockswp.com/demo/video-player-block-all-demos/)
 
 ### Use Cases
 
@@ -101,47 +70,47 @@ Did you like this plugin? Do you have a feature request? [Please share your feed
 
 ### Check out the Parent Plugin of this plugin-
 
-[**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
+[**B Blocks**](https://bblockswp.com) - A blocks collection and page building tool for Gutenberg.
 
 ### Check out our other WordPress Plugins-
 
-[**Html5 Video Player**](https://bplugins.com/products/html5-video-player/) – Display videos as single and playlist in multiple skins.
+[**Html5 Video Player**](https://bplugins.com/products/html5-video-player/) - Display videos as single and playlist in multiple skins.
 
-[**PDF Poster**](https://bplugins.com/products/pdf-poster/) – Display/Embed PDF files with different styles.
+[**PDF Poster**](https://bplugins.com/products/pdf-poster/) - Display/Embed PDF files with different styles.
 
-[**Html5 Audio Player**](https://bplugins.com/products/html5-audio-player/) – Listen audios with awesome visuals.
+[**Html5 Audio Player**](https://bplugins.com/products/html5-audio-player/) - Listen audios with awesome visuals.
 
-[**StreamCast**](https://bplugins.com/products/streamcast-radio-player/) – Customizable radio player with different skins.
+[**StreamCast**](https://bplugins.com/products/streamcast-radio-player/) - Customizable radio player with different skins.
 
-[**3D Viewer**](https://bplugins.com/products/3d-viewer/) – Embed 3D models and 3D products with interaction.
+[**3D Viewer**](https://bplugins.com/products/3d-viewer/) - Embed 3D models and 3D products with interaction.
 
-[**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
+[**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) - Show posts and custom posts in different layouts.
 
 == Installation ==
 
 **From your WordPress dashboard (recommended):**
 
-1. Go to **Plugins → Add New**.
+1. Go to **Plugins > Add New**.
 2. Search for **"Video Player Block"**.
 3. Click **Install Now**, then **Activate**.
 4. Add the **Video Player Block** to any post or page from the Gutenberg editor.
 
 **Manual installation:**
 
-1. Download the plugin ZIP file and upload the folder to the `/wp-content/plugins/` directory (or upload the ZIP via **Plugins → Add New → Upload Plugin**).
+1. Download the plugin ZIP file and upload the folder to the `/wp-content/plugins/` directory (or upload the ZIP via **Plugins > Add New > Upload Plugin**).
 2. Activate the plugin through the **Plugins** menu in WordPress.
 3. Add the block from the Gutenberg editor, or use the shortcode anywhere on your site.
 
 == Frequently Asked Questions ==
 
 = Is Video Player Block free? =
-Yes. The free version includes a responsive HTML5 video player with YouTube and Vimeo support, customizable controls, poster images, autoplay, a shortcode generator, and unlimited players. A Pro version adds advanced player engines, streaming, and additional video blocks.
+Yes. The free version includes a responsive HTML5 video player with YouTube and Vimeo support, customizable controls, poster images, autoplay, a shortcode generator, and unlimited players. A separate Pro plugin is optional.
 
 = How do I add a video player in WordPress with Gutenberg? =
 Open any post or page in the Gutenberg block editor, click the + (Add Block) button, search for "Video Player Block", insert it, then upload or paste your video URL. No coding or page builder is required.
 
 = What video types can I play? =
-You can play self-hosted MP4, WebM, and OGG files, plus YouTube and Vimeo videos. The Pro version adds HLS (.m3u8) and DASH (.mpd) streaming and external sources like Amazon S3, DigitalOcean Spaces, and BunnyCDN.
+You can play self-hosted MP4, WebM, and OGG files, plus YouTube and Vimeo videos.
 
 = Does it support YouTube or Vimeo? =
 Yes, Video Player Block fully supports YouTube and Vimeo. Simply paste the video URL, and the block will automatically handle the embedding using the integrated player engine for a consistent and professional experience.
@@ -150,22 +119,22 @@ Yes, Video Player Block fully supports YouTube and Vimeo. Simply paste the video
 Yes. The player is fully responsive and works across Chrome, Firefox, Safari, and Edge, as well as iPhone and Android devices.
 
 = Can I use the player outside the Gutenberg editor? =
-Yes. Use the shortcode `[video_player id="123"]` in classic content, widgets, or page builders that do not support Gutenberg blocks. Replace `123` with the ID of the Video Player post you created via the **Video Player** custom post type menu.
+Yes. Use the shortcode `[vpbp_video_player id="123"]` in classic content, widgets, or page builders that do not support Gutenberg blocks. Replace `123` with the ID of the Video Player post you created via the **Video Player** custom post type menu.
 
 = Can viewers download my videos? =
-That is up to you – the free version includes a download button toggle so you can enable or disable the download option for viewers.
+That is up to you - the free version includes a download button toggle so you can enable or disable the download option for viewers.
 
 = How many players can I publish on my site? =
-You can publish unlimited videos – there are no limits.
+You can publish unlimited videos - there are no limits.
 
 = How do I install this plugin? =
 You can install it like any other WordPress plugin. Please see the Installation tab for details.
 
 = Will this plugin work with the theme I use? =
-This plugin is compatible with most themes. Unfortunately, we cannot check it with all third-party themes (especially paid ones) for compatibility, therefore there are cases when this plugin does not work with a third-party theme. We constantly check this plugin for compatibility with third-party themes, and if we find an incompatibility we can fix on our part, we release an update. If you find a conflict between our plugin and a third-party theme, please let us know and we will definitely release an update to fix the problem.
+It works with most themes. If you find a conflict with a theme, please tell us on the support forum and we will fix it in an update.
 
 = Will this plugin work with other plugins that I use? =
-This plugin is compatible with most plugins. Unfortunately, we cannot check it with all third-party plugins (especially paid ones) for compatibility, therefore there are cases when this plugin does not work with a third-party plugin. We constantly check for compatibility, and if we find an incompatibility we can fix on our part, we release an update. If you find a conflict between our plugin and a third-party plugin, please let us know and we will definitely release an update to fix the problem.
+It works with most plugins. If you find a conflict, please tell us on the support forum and we will fix it in an update.
 
 = Where can I get support? =
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/video-player-block/).
@@ -174,7 +143,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 This plugin provides a shortcode to embed a saved Video Player anywhere in classic content, widgets, or page builders that do not support Gutenberg blocks.
 
-`[video_player id="123"]`
+`[vpbp_video_player id="123"]`
 
 Replace `123` with the ID of the Video Player post you have created via the **Video Player** custom post type menu.
 
@@ -182,30 +151,55 @@ Replace `123` with the ID of the Video Player post you have created via the **Vi
 
 1. Video Player
 2. Settings
-3. Videojs Player
-4. Vidstack Player
-5. React Video Player
-6. Video Gallery
-7. Video Playlist
-8. Video Lightbox
-9. Video Reels
-10. Video Comparison
-11. Video Testimonial Card
-12. Video Transcript
+3. Videojs Player (Pro)
+4. Vidstack Player (Pro)
+5. React Video Player (Pro)
+6. Video Gallery (Pro)
+7. Video Playlist (Pro)
+8. Video Lightbox (Pro)
+9. Video Reels (Pro)
+10. Video Comparison (Pro)
+11. Video Testimonial Card (Pro)
+12. Video Transcript (Pro)
+
+== External Services ==
+
+Nothing is sent anywhere when you install or activate the plugin. The admin fonts, icons, player files and sample video ship with the plugin. The services below are contacted only to play the videos you add, or when you open a dashboard page that needs one.
+
+= YouTube (Google) =
+* **Player and thumbnail** (`https://www.youtube.com`, `https://www.youtube-nocookie.com`, `https://i.ytimg.com`): only for YouTube videos you add. When a page with a YouTube video loads (with Lazy Load on, when the player scrolls into view), the visitor's browser loads the player from YouTube with the video ID and, if you did not set a poster image, the video thumbnail. YouTube receives the visitor's IP address and browser details. In the editor, the thumbnail is loaded from YouTube by its video ID.
+* **In the block editor**: when a block with a YouTube video is shown, the player and its script load for anyone editing the post, and YouTube receives the video ID.
+* Terms: [YouTube Terms of Service](https://www.youtube.com/t/terms). Privacy: [Google Privacy Policy](https://policies.google.com/privacy).
+
+= Vimeo =
+* **Player** (`https://player.vimeo.com`): only for Vimeo videos you add. When a page with a Vimeo video loads (with Lazy Load on, when the player scrolls into view), the visitor's browser loads the player from Vimeo with the video ID, and Vimeo receives the visitor's IP address and browser details.
+* **Player script and poster lookup** (`https://player.vimeo.com/api/player.js`, `https://vimeo.com/api/oembed.json`): the Vimeo player script is loaded together with the player for Vimeo videos, and the player can ask Vimeo's oEmbed endpoint for the video thumbnail by video URL when no poster is set.
+* **In the block editor**: when a block with a Vimeo video is shown, the player and its script load for anyone editing the post, and Vimeo receives the video ID.
+* Terms: [Vimeo Terms of Service](https://vimeo.com/terms). Privacy: [Vimeo Privacy Policy](https://vimeo.com/privacy).
+
+= Plugin dashboard (Help & Demos) =
+They make no requests on their own: the plans and features on the Pricing pages ship with the plugin. The sites below are opened only when you click a link to them. No data about your site is sent.
+* **Live demos** (`https://bblockswp.com`): only on the **Demos** tab, after you click a demo. The demo page opens in a new browser tab on bPlugins' demo site. [Privacy Policy](https://bplugins.com/privacy-policy/).
+* **Freemius checkout** (`https://checkout.freemius.com`): only when you click a Buy or Get Pro button on the **Pricing** or **Feature Comparison** tab. The checkout opens from Freemius, and what you enter there goes to Freemius. That page loads Freemius scripts and may use Google Analytics, set by Freemius. [Terms](https://freemius.com/terms/), [Privacy Policy](https://freemius.com/privacy/).
 
 == Source Code ==
 
 The non-minified source code for this plugin is available on our public repository:
 [GitHub Repository](https://github.com/bPlugins/video-player-block-free)
 
+Releases from version 2.3.1 on are tagged in the repository as vX.Y.Z, so the source of an installed version is the tag with the same number as its Stable tag.
+
 == Build Process ==
 
-This plugin uses a build process to generate the production assets (JS/CSS) located in the `build/` directory. The human-readable source code is available in the `src/` directory.
+This plugin uses a build process to generate the production assets (JS/CSS) located in the `build/` directory. The human-readable source code is in the `src/` directory of the GitHub repository linked above.
+
+The plugin imports shared components from the bpl-tools repository (https://github.com/bPlugins/bpl-tools, version 3.2.0). Clone both repositories into the same parent folder, so `bpl-tools` sits next to the plugin folder.
 
 To build the plugin from source:
-1. Clone the repository: https://github.com/bPlugins/video-player-block-free
-2. Install dependencies: `npm install`
-3. Run the build command: `npm run build`
+1. Clone the plugin repository: https://github.com/bPlugins/video-player-block-free and check out the tag of the version you want, for example `git checkout v2.3.2`
+2. Clone bpl-tools next to it and check out its tag: `git checkout v3.2.0`. Do not run `npm install` in the `bpl-tools` folder
+3. In the plugin folder, install dependencies: `npm ci`
+4. Run the build command: `npm run build`
 
 Build Tools Used: Webpack, Babel, PostCSS.
 
@@ -213,51 +207,56 @@ Build Tools Used: Webpack, Babel, PostCSS.
 
 This plugin uses the following third-party libraries:
 
-= Plyr =
+= Plyr 3.8.5 =
 * Source / GitHub: https://github.com/sampotts/plyr
-* License: MIT – https://github.com/sampotts/plyr/blob/master/LICENSE.md
-* Purpose: Media player control wrapper for YouTube, Vimeo, and self-hosted HTML5 video files.
+* License: MIT - https://github.com/sampotts/plyr/blob/master/LICENSE.md
+* Purpose: Media player control wrapper for YouTube, Vimeo, and self-hosted HTML5 video files. Version 3.8.5 is bundled at `public/js/plyr.js` and `public/css/plyr.css`.
+
+= Other bundled libraries =
+* [React Router](https://github.com/remix-run/react-router) 7.18.8 - MIT License (compiled into the Help & Demos page script).
+* [driver.js](https://github.com/kamranahmedse/driver.js) 1.14.0 - MIT License (compiled into the onboarding tour script).
+* [dnd kit](https://github.com/clauderic/dnd-kit) 6.3.1 - MIT License (compiled into the block editor script, used for drag and drop sorting).
+
+= Fonts and sample video =
+* [Roboto](https://github.com/googlefonts/roboto-3-classic) and [Lato](https://www.latofonts.com/) fonts - SIL Open Font License 1.1 (bundled in `public/fonts` for the plugin's admin screens).
+* Sample video at `public/sample/` (used by the patterns and the inserter preview): a short clip from [Sprite Fright](https://studio.blender.org/projects/sprite-fright/) by Blender Studio, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
 = bpl-tools =
 * Source / GitHub: https://github.com/bPlugins/bpl-tools
-* License: GPL-2.0-or-later – https://www.gnu.org/licenses/gpl-2.0.html
+* License: GPL-2.0-or-later - https://www.gnu.org/licenses/gpl-2.0.html
 * Purpose: Shared utility library providing admin dashboard components and common Gutenberg editor controls.
-* External Services: The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
-
-As the external service functionality is handled by bpl-tools as a third-party library, the following services are utilized:
-
-= bPlugins API =
-
-* **Service URL:** [https://api.bplugins.com](https://api.bplugins.com)
-* **Purpose:** The plugin's admin dashboard fetches product comparison data and pricing information to display relevant upgrade options and feature details.
-* **Data Sent:** Only the plugin slug is transmitted; no personal or site data is collected.
-* **Terms of Service:** [https://bplugins.com/terms-of-service/](https://bplugins.com/terms-of-service/)
-* **Privacy Policy:** [https://bplugins.com/privacy-policy/](https://bplugins.com/privacy-policy/)
-
-= WordPress.org Plugins API =
-
-* **Service URL:** [https://api.wordpress.org/plugins/info/1.2/](https://api.wordpress.org/plugins/info/1.2/)
-* **Purpose:** The admin dashboard queries the official WordPress.org Plugins API to retrieve and display a curated list of other plugins by the same author ("Our Plugins" section).
-* **Data Sent:** Plugin slugs and author name; no personal or site data is collected.
-* **Terms of Service:** [https://wordpress.org/about/tos/](https://wordpress.org/about/tos/)
-* **Privacy Policy:** [https://wordpress.org/about/privacy/](https://wordpress.org/about/privacy/)
+* External Services: None. The pages that use the library make no requests of their own; the plans and features on the Pricing pages ship with the plugin.
 
 
-= Freemius Lite SDK =
-* **Source:** [https://bplugins.com/](https://bplugins.com/)
-* **GitHub:** [https://github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk)
-* **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
-* **Purpose:** Provides an opt-in consent form for usage tracking and analytics to help improve the plugin. No data is sent before explicit user consent.
-* **External Services:** Communicates with `api.bplugins.com` (activation events) and `wp.freemius.com` (opt-in processing) only after user opt-in. See [bPlugins Privacy Policy](https://bplugins.com/privacy-policy/) and [Freemius Privacy Policy](https://freemius.com/privacy/).
 
 
 = Video Player Block by B Plugins =
 * **Source:** [https://github.com/bPlugins/video-player-block-free](https://github.com/bPlugins/video-player-block-free)
-* **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
+* **License:** GPLv3 or later - [https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html)
 * **Purpose:** A Gutenberg block for embedding and playing videos with support for YouTube, Vimeo, and self-hosted HTML5 video files. Includes customizable controls, responsiveness, and various playback options.
 
 == Changelog ==
+
+= 2.3.2 - 27 December 2026 =
+* Security: Text typed into block markup can no longer add its own CSS to the page.
+* Security: A color saved in a block's Accent Color can no longer run a script in the editor.
+* Security: Video, poster and caption links are checked before they are shown, and the shortcode only shows Video Player posts.
+* Security: A caption name can no longer run a script.
+* Update: Removed the bundled Freemius SDK, so there is no opt-in screen.
+* Update: Removed the offers page.
+* Update: Plyr 3.8.5 is bundled and loads only on pages that have a video player.
+* Tweak: The admin dashboard makes no remote calls and installs no plugins.
+* Tweak: Added prefixed shortcode tags. The old ones keep working.
+* Tweak: Removed unused editor and dashboard styles.
+* Tweak: The plugin says why it turns itself off next to the Pro plugin, and uninstall keeps your data while Pro is installed.
+* Fix: The Help & Demos page opens only after the first activation.
+* Tweak: Caption tracks can be reordered with the keyboard, and the dashboard menu stays visible on laptop screens.
+* Fix: A Vimeo video with no poster no longer sends a broken image request in the editor.
+* Fix: An empty caption entry no longer breaks the player.
+* Fix: Video Fit "Fill" no longer zooms in too far on Vimeo videos.
+* Tweak: Entries that older versions left in the database are removed after the update.
+* Tweak: The refund texts on the Pricing and Feature Comparison pages match our refund policy.
 
 = 2.3.1 - 2 December 2026 =
 * Tweak: Added an offers page to the plugin menu.
@@ -271,7 +270,7 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Fix: An empty player renders nothing; smaller editor bundle.
 * Fix: The editor and the page now show the same YouTube thumbnail.
 * Fix: YouTube captions stay off in the editor when the setting is off, also on a slow site.
-* Security: Block settings can no longer break out of the block's CSS; the `[video_player id=…]` shortcode only shows Video Player posts; the admin dashboard library is updated.
+* Security: Block settings can no longer break out of the block's CSS; the `[video_player id=...]` shortcode only shows Video Player posts; the admin dashboard library is updated.
 * Tweak: The first-time tour only appears where it fits (post editor, admin-only tours for admins).
 * New: Dashboard, Docs, Support and Rate links on the Plugins screen.
 * Fix: Activating Pro now always turns Free off, whichever folder Free is installed in.
@@ -283,15 +282,10 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Tweak: Improved data cleanup handling on plugin uninstall.
 
 = 2.2.0 - 13 October 2026 =
-* Update: Freemius SDK updated to 2.13.5.
-* Fix: After activating the plugin, the page no longer says you are not allowed to access it. The Freemius opt-in now opens first, then the first page of the plugin.
-* **Fixed: every bundled section showed a black player.** The posters were being set, but they are drawn inline as data URIs and their SVG attribute quotes were left raw. Plyr applies a poster as CSS — `background-image: url('...')` — so the first apostrophe inside the URI closed that string early, the whole declaration was dropped, and each section opened on an empty black frame instead of its poster. The quotes are now encoded.
-* Fixed: the same raw quotes were in the block's inserter preview, so hovering the block in the inserter also showed a black player.
-* Fixed: the two-column sections sat at the theme's content width instead of using the width of the section around them, rendering at roughly half the size intended.
-* **New — five ready-made sections.** The block used to arrive from the inserter with no video at all, which is a long way from the hero, demo or lesson most people came here to build. Five patterns now ship under **Video Players** in the inserter: Full-width video hero, Product demo beside its copy, Lesson with restart and seek controls, Customer story with quote, and Podcast episode with show notes.
-* Each arrives finished — heading, copy, aspect ratio, corner radius, accent colour and a control set chosen for the job. A lesson turns Restart on, a hero strips the controls back, a podcast episode turns Picture-in-Picture on, so the controls you already had are visible rather than buried in a settings panel.
-* **Fixed: the block had no usable inserter preview.** Its example set two attributes that do not exist on the block — `preview` and `sourceType` — while the video source itself defaults to empty, so hovering the block in the inserter showed an empty player. It now previews a real one.
-* Pattern posters are **drawn inline rather than fetched**, so a freshly inserted section renders instantly and can never show a broken poster.
+* Fix: Bundled sections showed a black player because poster image quotes were not encoded.
+* Fix: The block's inserter preview showed an empty player. It now previews a real one.
+* Fix: Two-column sections now use the width of the section around them.
+* New: Five ready-made sections under **Video Players** in the inserter: Full-width video hero, Product demo, Lesson, Customer story and Podcast episode. Posters are drawn inline, so nothing is fetched.
 
 = 2.1.1 - 08 Jul 2026 =
 * Add custom aspect ratios.
@@ -300,19 +294,6 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Lazy load controls.
 * Responsive design.
 * Fix some bugs.
-
-= 2.0.0 - 10 Jun 2026 =
-* Add 7 new Pro video blocks: Video Gallery, Video Playlist, Video Lightbox, Video Reels, Video Comparison, Video Testimonial Card, and Video Transcript.
-* Add HLS (.m3u8) and DASH (.mpd) streaming support.
-* Add Mux video integration and external source support (Amazon S3, DigitalOcean Spaces, BunnyCDN).
-* Add lazy loading, preloading, and Google Cast / Chromecast support.
-* Improve player styling: custom aspect ratios, glassmorphism controls, advanced shadow and border options.
-* General performance improvements and bug fixes.
-
-= 1.0.6 - 20 Nov 2024 =
-* Fix multiple render issue
-* Add 3 new advanced video player blocks (React, Video.js, Vidstack)
-* Fix build error
 
 = 1.0.5 - 8 Jan 2024 =
 * Fix autoplay.

@@ -7,10 +7,9 @@
  * a video player: a hero, a demo beside its copy, a lesson, a customer story,
  * a podcast episode. Insert one, swap the video, done.
  *
- * On the source: every pattern points at the same public sample clip the
- * sibling Video Gallery Block already ships as its own default. Bundling
- * arbitrary third-party videos would be worse — they rot, and they are not
- * ours to feature. The posters, which are what a paused player shows, are
+ * On the source: every pattern points at the one sample clip shipped in
+ * public/sample (Sprite Fright, Blender Studio, CC BY 4.0), so nothing is
+ * loaded from another site. The posters, which are what a paused player shows, are
  * drawn inline so a pattern renders instantly and cannot 404.
  *
  * @package video-player-block
@@ -21,9 +20,25 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * The public sample clip used by every bundled pattern.
+ * The sample clip shipped with the plugin, used by every bundled pattern and
+ * by the inserter preview.
+ *
+ * @return string
  */
-const VPBP_PATTERN_VIDEO = 'https://files.vidstack.io/sprite-fight/720p.mp4';
+function vpbp_sample_video() {
+	return VPBP_PUBLIC_DIR . 'sample/sprite-fight.mp4';
+}
+
+// block.json cannot know the plugin's URL, so the preview video gets it here.
+add_filter(
+	'block_type_metadata',
+	function ( $metadata ) {
+		if ( 'vpb/video' === ( $metadata['name'] ?? '' ) && isset( $metadata['example']['attributes'] ) ) {
+			$metadata['example']['attributes']['source'] = vpbp_sample_video();
+		}
+		return $metadata;
+	}
+);
 
 /**
  * An inline poster: a two-tone diagonal composition, 1280x720.
@@ -62,7 +77,7 @@ function vpbp_pattern_poster( $back, $front ) {
  */
 function vpbp_pattern_block( $attrs ) {
 	$attrs = array_merge(
-		array( 'source' => VPBP_PATTERN_VIDEO ),
+		array( 'source' => vpbp_sample_video() ),
 		$attrs
 	);
 
@@ -297,7 +312,7 @@ function vpbp_register_patterns() {
 		'description' => __( 'A tutorial or course lesson, with Restart, Rewind and Fast-forward switched on so a viewer can go back over a step.', 'video-player-block' ),
 		'keywords'    => array( 'lesson', 'course', 'tutorial', 'lms', 'training' ),
 		'content'     => vpbp_pattern_group(
-			vpbp_pattern_heading( __( 'Lesson 3 — Building your first layout', 'video-player-block' ), 2, false )
+			vpbp_pattern_heading( __( 'Lesson 3: Building your first layout', 'video-player-block' ), 2, false )
 			. vpbp_pattern_paragraph( __( 'Nine minutes. By the end you will have a page you can publish.', 'video-player-block' ), false )
 			. vpbp_pattern_spacer( 16 )
 			. vpbp_pattern_block(
@@ -334,8 +349,8 @@ function vpbp_register_patterns() {
 			)
 			. vpbp_pattern_spacer( 24 )
 			. '<!-- wp:quote --><blockquote class="wp-block-quote">'
-			. '<!-- wp:paragraph --><p>' . esc_html__( 'We replaced three plugins with this one, and the pages load faster than they did before.', 'video-player-block' ) . '</p><!-- /wp:paragraph -->'
-			. '<cite>' . esc_html__( 'Emily Watson — Head of Operations, Meridian', 'video-player-block' ) . '</cite>'
+			. '<!-- wp:paragraph --><p>' . esc_html__( 'Write what your customer said about you here.', 'video-player-block' ) . '</p><!-- /wp:paragraph -->'
+			. '<cite>' . esc_html__( 'Customer name, role and company', 'video-player-block' ) . '</cite>'
 			. '</blockquote><!-- /wp:quote -->'
 		),
 	);
@@ -346,7 +361,7 @@ function vpbp_register_patterns() {
 		'description' => __( 'A video episode with the title, date and show notes beneath it, and Picture-in-Picture on so a listener can keep it running while they read.', 'video-player-block' ),
 		'keywords'    => array( 'podcast', 'episode', 'show notes', 'interview' ),
 		'content'     => vpbp_pattern_group(
-			vpbp_pattern_heading( __( 'Episode 14 — Shipping on Fridays', 'video-player-block' ), 2, false )
+			vpbp_pattern_heading( __( 'Episode 14: Shipping on Fridays', 'video-player-block' ), 2, false )
 			. vpbp_pattern_paragraph( __( '6 September 2026 · 48 minutes', 'video-player-block' ), false )
 			. vpbp_pattern_spacer( 16 )
 			. vpbp_pattern_block(
@@ -366,9 +381,9 @@ function vpbp_register_patterns() {
 			. vpbp_pattern_spacer( 24 )
 			. vpbp_pattern_heading( __( 'In this episode', 'video-player-block' ), 3, false )
 			. '<!-- wp:list --><ul class="wp-block-list">'
-			. '<li>' . esc_html__( '02:10 — Why the deploy freeze never worked', 'video-player-block' ) . '</li>'
-			. '<li>' . esc_html__( '14:45 — What we measure instead', 'video-player-block' ) . '</li>'
-			. '<li>' . esc_html__( '31:20 — The rollback that changed our minds', 'video-player-block' ) . '</li>'
+			. '<li>' . esc_html__( '02:10 - Why the deploy freeze never worked', 'video-player-block' ) . '</li>'
+			. '<li>' . esc_html__( '14:45 - What we measure instead', 'video-player-block' ) . '</li>'
+			. '<li>' . esc_html__( '31:20 - The rollback that changed our minds', 'video-player-block' ) . '</li>'
 			. '</ul><!-- /wp:list -->'
 		),
 	);
